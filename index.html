@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Lowongan Pekerjaan</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>💼 Portal Lowongan Pekerjaan</h1>
+    <p class="subtitle">Temukan pekerjaan impianmu di sini</p>
+</header>
+
+<div class="container">
+    <!-- Search & Filter Section -->
+    <div class="search-section">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Cari lowongan..." class="search-input">
+        </div>
+        
+        <div class="filter-sort">
+            <select id="categoryFilter" class="filter-select">
+                <option value="">📂 Semua Kategori</option>
+            </select>
+            
+            <select id="sortBy" class="filter-select">
+                <option value="nama">Urutkan: Nama (A-Z)</option>
+                <option value="gaji-asc">💰 Gaji: Terendah</option>
+                <option value="gaji-desc">💰 Gaji: Tertinggi</option>
+            </select>
+            
+            <button id="resetBtn" class="btn-reset">🔄 Reset</button>
+        </div>
+    </div>
+
+    <!-- Jobs Container -->
+    <div class="info-bar">
+        <span id="jobCount">Menampilkan 0 lowongan</span>
+    </div>
+    
+    <div id="jobContainer" class="job-container"></div>
+</div>
+
+<!-- Modal Detail -->
+<div class="modal" id="detailModal">
+    <div class="modal-content">
+        <span class="close" onclick="tutupModal()">&times;</span>
+        
+        <h2 id="detailNama"></h2>
+        <div class="detail-tags">
+            <span class="detail-tag" id="detailKategoriTag"></span>
+            <span class="detail-tag" id="detailTipeTag"></span>
+        </div>
+        
+        <div class="detail-info">
+            <div class="info-item">
+                <strong>🏢 Perusahaan:</strong>
+                <span id="detailPerusahaan"></span>
+            </div>
+            <div class="info-item">
+                <strong>📍 Lokasi:</strong>
+                <span id="detailLokasi"></span>
+            </div>
+            <div class="info-item">
+                <strong>💰 Gaji:</strong>
+                <span id="detailGaji"></span>
+            </div>
+            <div class="info-item">
+                <strong>📋 Tipe:</strong>
+                <span id="detailTipe"></span>
+            </div>
+        </div>
+        
+        <div class="detail-section">
+            <h3>📝 Deskripsi</h3>
+            <p id="detailDeskripsi"></p>
+        </div>
+        
+        <div class="detail-section">
+            <h3>✅ Requirement</h3>
+            <ul id="detailRequirement"></ul>
+        </div>
+        
+        <div class="detail-actions">
+            <button class="btn-apply">💼 Lamar Sekarang</button>
+            <button class="btn-close" onclick="tutupModal()">Tutup</button>
+        </div>
+    </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

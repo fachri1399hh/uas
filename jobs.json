@@ -1,0 +1,102 @@
+[
+  {
+    "nama": "Frontend Developer",
+    "kategori": "Teknologi Informasi",
+    "perusahaan": "PT Tech Innovation",
+    "lokasi": "Jakarta, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 8.000.000 - Rp 12.000.000",
+    "deskripsi": "Kami mencari Frontend Developer yang berpengalaman untuk mengembangkan tampilan website yang responsif dan interaktif menggunakan React dan Vue.js. Bergabunglah dengan tim yang dinamis dan kreatif.",
+    "requirement": ["HTML/CSS/JavaScript", "React atau Vue.js", "Git", "Responsive Design"]
+  },
+  {
+    "nama": "Guru Matematika",
+    "kategori": "Pendidikan",
+    "perusahaan": "SMA Negeri 1 Jakarta",
+    "lokasi": "Jakarta, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 4.500.000 - Rp 7.000.000",
+    "deskripsi": "Mengajar dan membimbing siswa dalam mata pelajaran matematika dengan metodologi pembelajaran yang inovatif dan interaktif.",
+    "requirement": ["Gelar S1 Pendidikan Matematika", "Sertifikat Mengajar", "Pengalaman minimal 2 tahun"]
+  },
+  {
+    "nama": "Perawat",
+    "kategori": "Kesehatan",
+    "perusahaan": "Rumah Sakit Medika Jaya",
+    "lokasi": "Bandung, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 5.000.000 - Rp 8.000.000",
+    "deskripsi": "Memberikan pelayanan kesehatan berkualitas dan perawatan pasien dengan standar internasional di fasilitas rumah sakit modern.",
+    "requirement": ["Gelar D3/S1 Keperawatan", "Lisensi Perawat", "Pengalaman di rumah sakit"]
+  },
+  {
+    "nama": "Akuntan",
+    "kategori": "Keuangan",
+    "perusahaan": "PT Finansial Consulting",
+    "lokasi": "Surabaya, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 6.000.000 - Rp 10.000.000",
+    "deskripsi": "Mengelola laporan keuangan, audit internal, dan transaksi perusahaan. Posisi ini memerlukan perhatian terhadap detail dan keahlian analisis keuangan.",
+    "requirement": ["Gelar S1 Akuntansi", "PAAK/CPA", "Penguasaan SAP", "Microsoft Excel Expert"]
+  },
+  {
+    "nama": "Digital Marketing Specialist",
+    "kategori": "Pemasaran",
+    "perusahaan": "PT Digital Solutions",
+    "lokasi": "Jakarta, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 5.000.000 - Rp 9.000.000",
+    "deskripsi": "Membuat dan mengeksekusi strategi pemasaran digital, mengelola media sosial, dan melakukan campaign online yang efektif.",
+    "requirement": ["Penguasaan Google Analytics", "Social Media Marketing", "SEO/SEM", "Content Creation"]
+  },
+  {
+    "nama": "Executive Chef",
+    "kategori": "Kuliner",
+    "perusahaan": "Restaurant Gold Spoon",
+    "lokasi": "Bali, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 8.000.000 - Rp 15.000.000",
+    "deskripsi": "Bertanggung jawab untuk menciptakan menu inovatif, mengelola dapur, dan mengembangkan kuliner yang menarik bagi pelanggan premium.",
+    "requirement": ["Pengalaman 5+ tahun di kitchen", "Pemahaman Food Safety", "Leadership Skills", "Kreativitas Tinggi"]
+  },
+  {
+    "nama": "Pilot Komersial",
+    "kategori": "Transportasi",
+    "perusahaan": "PT Garuda Airlines",
+    "lokasi": "Jakarta, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 20.000.000 - Rp 50.000.000",
+    "deskripsi": "Mengoperasikan pesawat penerbangan komersial dan memastikan keselamatan serta kenyamanan penumpang selama penerbangan.",
+    "requirement": ["Commercial Pilot License", "Sertifikat Medical", "Flight Hours 1500+", "English Proficiency"]
+  },
+  {
+    "nama": "Pengacara Hukum",
+    "kategori": "Hukum",
+    "perusahaan": "Firm Hukum Mitra Sejati",
+    "lokasi": "Medan, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 10.000.000 - Rp 25.000.000",
+    "deskripsi": "Memberikan konsultasi hukum, pendampingan klien, dan menangani kasus-kasus perdata maupun pidana.",
+    "requirement": ["Gelar S1 Hukum", "CPNS-LK", "Pengalaman minimal 3 tahun", "Penguasaan Hukum Pidana/Perdata"]
+  },
+  {
+    "nama": "Data Scientist",
+    "kategori": "Teknologi Informasi",
+    "perusahaan": "PT AI Solutions",
+    "lokasi": "Jakarta, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 12.000.000 - Rp 18.000.000",
+    "deskripsi": "Menganalisis data kompleks, membuat predictive models, dan memberikan insights untuk mendukung keputusan bisnis strategis.",
+    "requirement": ["Python/R Programming", "Machine Learning", "SQL", "Data Visualization"]
+  },
+  {
+    "nama": "HR Manager",
+    "kategori": "Manajemen Sumber Daya Manusia",
+    "perusahaan": "PT Global Resources",
+    "lokasi": "Jakarta, Indonesia",
+    "tipe": "Full-time",
+    "gaji": "Rp 9.000.000 - Rp 14.000.000",
+    "deskripsi": "Mengelola fungsi HR secara keseluruhan termasuk rekrutmen, training, dan employee relations.",
+    "requirement": ["Gelar S1 Psikologi/Manajemen", "Sertifikat HR", "Pengalaman 5+ tahun", "Leadership Skills"]
+  }
+]
